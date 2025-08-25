@@ -1,0 +1,16 @@
+H:\C#-20250819T190442Z-1-001\C#\Review Exercises-20250825T183730Z-1-001\Review Exercises\ch03\CalculateLetterGrade\CalculateLetterGrade\bin\Debug\net7.0-windows\CalculateLetterGrade.exe
+H:\C#-20250819T190442Z-1-001\C#\Review Exercises-20250825T183730Z-1-001\Review Exercises\ch03\CalculateLetterGrade\CalculateLetterGrade\bin\Debug\net7.0-windows\CalculateLetterGrade.deps.json
+H:\C#-20250819T190442Z-1-001\C#\Review Exercises-20250825T183730Z-1-001\Review Exercises\ch03\CalculateLetterGrade\CalculateLetterGrade\bin\Debug\net7.0-windows\CalculateLetterGrade.runtimeconfig.json
+H:\C#-20250819T190442Z-1-001\C#\Review Exercises-20250825T183730Z-1-001\Review Exercises\ch03\CalculateLetterGrade\CalculateLetterGrade\bin\Debug\net7.0-windows\CalculateLetterGrade.dll
+H:\C#-20250819T190442Z-1-001\C#\Review Exercises-20250825T183730Z-1-001\Review Exercises\ch03\CalculateLetterGrade\CalculateLetterGrade\bin\Debug\net7.0-windows\CalculateLetterGrade.pdb
+H:\C#-20250819T190442Z-1-001\C#\Review Exercises-20250825T183730Z-1-001\Review Exercises\ch03\CalculateLetterGrade\CalculateLetterGrade\obj\Debug\net7.0-windows\CalculateLetterGrade.frmCalculateGrade.resources
+H:\C#-20250819T190442Z-1-001\C#\Review Exercises-20250825T183730Z-1-001\Review Exercises\ch03\CalculateLetterGrade\CalculateLetterGrade\obj\Debug\net7.0-windows\CalculateLetterGrade.csproj.GenerateResource.cache
+H:\C#-20250819T190442Z-1-001\C#\Review Exercises-20250825T183730Z-1-001\Review Exercises\ch03\CalculateLetterGrade\CalculateLetterGrade\obj\Debug\net7.0-windows\CalculateLetterGrade.GeneratedMSBuildEditorConfig.editorconfig
+H:\C#-20250819T190442Z-1-001\C#\Review Exercises-20250825T183730Z-1-001\Review Exercises\ch03\CalculateLetterGrade\CalculateLetterGrade\obj\Debug\net7.0-windows\CalculateLetterGrade.AssemblyInfoInputs.cache
+H:\C#-20250819T190442Z-1-001\C#\Review Exercises-20250825T183730Z-1-001\Review Exercises\ch03\CalculateLetterGrade\CalculateLetterGrade\obj\Debug\net7.0-windows\CalculateLetterGrade.AssemblyInfo.cs
+H:\C#-20250819T190442Z-1-001\C#\Review Exercises-20250825T183730Z-1-001\Review Exercises\ch03\CalculateLetterGrade\CalculateLetterGrade\obj\Debug\net7.0-windows\CalculateLetterGrade.csproj.CoreCompileInputs.cache
+H:\C#-20250819T190442Z-1-001\C#\Review Exercises-20250825T183730Z-1-001\Review Exercises\ch03\CalculateLetterGrade\CalculateLetterGrade\obj\Debug\net7.0-windows\CalculateLetterGrade.dll
+H:\C#-20250819T190442Z-1-001\C#\Review Exercises-20250825T183730Z-1-001\Review Exercises\ch03\CalculateLetterGrade\CalculateLetterGrade\obj\Debug\net7.0-windows\refint\CalculateLetterGrade.dll
+H:\C#-20250819T190442Z-1-001\C#\Review Exercises-20250825T183730Z-1-001\Review Exercises\ch03\CalculateLetterGrade\CalculateLetterGrade\obj\Debug\net7.0-windows\CalculateLetterGrade.pdb
+H:\C#-20250819T190442Z-1-001\C#\Review Exercises-20250825T183730Z-1-001\Review Exercises\ch03\CalculateLetterGrade\CalculateLetterGrade\obj\Debug\net7.0-windows\CalculateLetterGrade.genruntimeconfig.cache
+H:\C#-20250819T190442Z-1-001\C#\Review Exercises-20250825T183730Z-1-001\Review Exercises\ch03\CalculateLetterGrade\CalculateLetterGrade\obj\Debug\net7.0-windows\ref\CalculateLetterGrade.dll
